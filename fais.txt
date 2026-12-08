@@ -1,0 +1,50 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on developing machines capable of performing tasks that normally require human intelligence. These tasks include problem-solving, decision-making, language understanding, image recognition, and learning from experience.
+
+
+Machine Learning is a subset of Artificial Intelligence that enables computers to learn patterns from data without being explicitly programmed for every task. Common types of machine learning include supervised learning, unsupervised learning, and reinforcement learning.
+
+Supervised learning uses labeled datasets to train models. Examples include spam detection, house price prediction, and sentiment classification.
+
+Unsupervised learning works with unlabeled data to discover hidden patterns. Clustering and dimensionality reduction are common unsupervised learning techniques.
+
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks with multiple layers. It is particularly useful for complex tasks involving images, audio, and natural language.
+
+Popular deep learning architectures include Artificial Neural Networks, Convolutional Neural Networks, Recurrent Neural Networks, and Transformers.
+
+## Natural Language Processing
+
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language. Common NLP applications include chatbots, machine translation, text summarization, sentiment analysis, and question answering.
+
+Tokenization is the process of breaking text into smaller units called tokens. Embeddings convert words or text into numerical vectors that represent their semantic information.
+
+
+The Transformer is a deep learning architecture introduced for sequence-processing tasks. It uses attention mechanisms instead of recurrent processing.
+
+Self-attention helps a model understand relationships between different tokens in a sequence. Query, Key, and Value vectors are used to calculate attention scores and combine information.
+
+Multi-Head Attention uses multiple attention heads to learn different relationships between tokens simultaneously.
+
+The Transformer architecture includes encoder and decoder components. The encoder processes input tokens, while the decoder generates output tokens. Decoder masked attention prevents a token from attending to future tokens.
+
+## Large Language Models
+
+Large Language Models (LLMs) are AI models trained on massive amounts of text data. They can understand and generate human-like text.
+
+Most modern LLMs are based on the Transformer architecture. They generate responses by predicting the next token based on the available context.
+
+Examples of LLMs include GPT, Llama, Gemma, and Mistral.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with Large Language Models. Instead of relying only on information learned during training, an LLM can retrieve relevant information from external documents before generating an answer.
+
+A typical RAG pipeline includes document loading, text splitting, embedding generation, vector storage, similarity search, and answer generation.
+
+Embeddings represent text as numerical vectors. Texts with similar meanings can have nearby vector representations in an embedding space.
+
+A vector database stores embeddings and supports similarity searches. FAISS is a library developed by Meta AI for efficient similarity search and clustering of dense vectors.
+
+FAISS can retrieve vectors that are similar to a query vector. It is commonly used in semantic search and Retrieval-Augmented Generation applications.
+
+Python is a high-level programming language widely used in Artificial Intelligence, Machine Learning, automation, and backend development.
+
+Popular Python libraries include NumPy for numerical computing, Pandas for data manipulation, Scikit-learn for machine learning, TensorFlow and PyTorch for deep learning, and LangChain for developing applications powered by language models.

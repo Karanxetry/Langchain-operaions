@@ -4,3 +4,9 @@ langchain_community
 pypdf
 bs4
 langchain_text_splitters
+dotenv
+sentence_transformers
+langchain_huggingface
+faiss-cpu
+langchain_chroma
+streamlit
